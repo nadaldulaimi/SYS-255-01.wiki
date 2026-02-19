@@ -1,0 +1,1 @@
+I think I am in a pretty good spot of cabling, hostnames, IPs, and services. 
